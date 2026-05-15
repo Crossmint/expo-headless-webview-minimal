@@ -4,8 +4,6 @@ The smallest possible React Native (Expo) example of Crossmint's headless checko
 
 Stack: Expo + TypeScript on the client, Deno + TypeScript on the backend.
 
-This is the same pattern FOMO uses in production.
-
 ## How it works
 
 1. The Expo app calls the Deno backend at `${EXPO_PUBLIC_BACKEND_URL}/create-order`
