@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Crossmint Headless WebView Minimal",
+    "slug": "expo-headless-webview-minimal",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.crossmint.expoheadlesswebviewminimal"
+    },
+    "android": {
+      "package": "com.crossmint.expoheadlesswebviewminimal"
+    }
+  }
+}
